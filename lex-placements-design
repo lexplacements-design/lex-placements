@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lex Placements | Remote Legal Support for U.S. Law Firms</title>
+  <meta name="description" content="Dedicated, U.S.-hours-ready Paralegals, Case Managers, and Legal Intake Specialists in the Philippines supporting U.S. law firms across all practice areas and cloud legal workflows." />
+  <meta name="keywords" content="Lex Placements, remote legal staffing, virtual paralegals for US law firms, remote legal case managers, legal intake specialists, litigation paralegal, family law paralegal, immigration paralegal" />
+  <meta name="author" content="John Xyle Mark Bauso — Lex Placements" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing Metadata -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Lex Placements" />
+  <meta property="og:title" content="Lex Placements | Remote Legal Support for U.S. Law Firms" />
+  <meta property="og:description" content="Immediate access to English-proficient Paralegals, Case Managers, and Legal Intake Specialists working full EST, CST, MST, and PST business hours." />
+  <meta property="og:url" content="https://lexplacements.com" />
+
+  <!-- Twitter Card Metadata -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lex Placements | Remote Legal Support for U.S. Law Firms" />
+  <meta name="twitter:description" content="Remote legal support professionals in the Philippines ready on U.S. time zones for U.S. law firms across all practice areas." />
+
+  <!-- JSON-LD Structured Data (Organization & Founder) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Lex Placements",
+      "url": "https://lexplacements.com",
+      "email": "lexplacements88@gmail.com",
+      "description": "Remote Paralegals, Case Managers, and Legal Intake Specialists in the Philippines serving U.S. law firms on EST, CST, MST, and PST hours.",
+      "founder": {
+        "@type": "Person",
+        "name": "John Xyle Mark Bauso",
+        "jobTitle": "Founder & Principal Recruiter",
+        "email": "jxmblegal@gmail.com",
+        "sameAs": "https://www.linkedin.com/in/john-xyle-mark-bauso-8b259344b/"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/john-xyle-mark-bauso-8b259344b/",
+        "https://www.facebook.com/profile.php?id=61573024976126",
+        "https://www.instagram.com/lex_placements/"
+      ]
+    }
+  </script>
+
+  <!-- Google Fonts: Playfair Display (Executive Serif) & Inter (Clean Sans-Serif) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: {
+              950: '#000000',
+              900: '#0B0B0D',
+              800: '#141417',
+              700: '#222227',
+            },
+            gold: {
+              50: '#FDFBF3',
+              100: '#FAF3D9',
+              300: '#F3D778',
+              400: '#E5C158',
+              500: '#D4AF37',
+              600: '#B59224',
+              700: '#8F7117',
+            },
+            alabaster: {
+              50: '#FAFAFA',
+              100: '#F4F4F6',
+            }
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          boxShadow: {
+            'executive': '0 10px 30px -5px rgba(0, 0, 0, 0.06), 0 4px 12px -2px rgba(0, 0, 0, 0.03)',
+            'executive-lg': '0 20px 45px -10px rgba(0, 0, 0, 0.22)',
+            'gold-glow': '0 8px 25px -4px rgba(212, 175, 55, 0.28)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Jet-black & metallic gold architectural grid background for hero */
+    .hero-pattern {
+      background-color: #000000;
+      background-image:
+        radial-gradient(at 82% 18%, rgba(229, 193, 88, 0.16) 0px, transparent 52%),
+        radial-gradient(at 12% 88%, rgba(20, 20, 23, 0.95) 0px, transparent 58%),
+        linear-gradient(to right, rgba(229, 193, 88, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(229, 193, 88, 0.04) 1px, transparent 1px);
+      background-size: auto, auto, 52px 52px, 52px 52px;
+    }
+
+    /* Metallic gold gradient button & badge utility */
+    .gold-metallic-bg {
+      background: linear-gradient(135deg, #F3D778 0%, #E5C158 45%, #C9A227 100%);
+    }
+    .gold-metallic-bg:hover {
+      background: linear-gradient(135deg, #F7E092 0%, #E9C866 50%, #D4AF37 100%);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0B0D;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #333338;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+  </style>
+</head>
+<body class="bg-alabaster-50 text-obsidian-900 font-sans antialiased selection:bg-gold-100 selection:text-obsidian-950">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY JET-BLACK EXECUTIVE NAVIGATION BAR                               -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-obsidian-950/95 backdrop-blur-md border-b border-gold-400/25 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 sm:h-24">
+
+        <!-- Upper-Left Brand Wordmark Link (Clean, without extra logo graphic) -->
+        <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="flex flex-col">
+            <span class="font-serif text-lg sm:text-xl font-bold tracking-tight text-white group-hover:text-gold-300 transition-colors">
+              Lex Placements
+            </span>
+            <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-gold-400 font-semibold mt-0.5">
+              U.S. Legal Talent Partners
+            </span>
+          </div>
+          <div class="hidden xl:block pl-3 border-l border-gold-400/25">
+            <span class="text-xs text-zinc-400 block">
+              Capabilities &amp; Live Roster
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-zinc-300">
+          <a href="#why-lex" class="hover:text-gold-400 transition-colors">Why Us</a>
+          <a href="#roles-tech" class="hover:text-gold-400 transition-colors">Roles &amp; Tech</a>
+          <a href="#talent-bench" class="hover:text-gold-400 transition-colors">Talent Bench</a>
+          <a href="#engagement" class="hover:text-gold-400 transition-colors">Engagement</a>
+          <a href="#request-profiles" class="hover:text-gold-400 transition-colors">Request Profiles</a>
+        </nav>
+
+        <!-- Action Buttons -->
+        <div class="flex items-center gap-2.5 sm:gap-3">
+          <!-- Mobile Menu Button -->
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-label="Toggle Menu"
+            class="lg:hidden p-2.5 rounded-lg text-zinc-300 hover:text-gold-400 hover:bg-obsidian-800 transition-colors"
+          >
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-obsidian-900 border-t border-gold-400/20 px-4 pt-3 pb-5 space-y-2">
+      <a href="#why-lex" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400">Why Lex Placements</a>
+      <a href="#roles-tech" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400">Roles &amp; Tech</a>
+      <a href="#talent-bench" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400">Live Talent Bench</a>
+      <a href="#engagement" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400">Engagement Models</a>
+      <a href="#request-profiles" class="block px-3 py-2.5 rounded-lg text-sm font-medium text-zinc-200 hover:bg-obsidian-800 hover:text-gold-400">Request Blind Profiles</a>
+      <div class="pt-3 border-t border-zinc-800 flex items-center justify-end">
+        <button
+          type="button"
+          onclick="openContactWidgetModal()"
+          class="px-4 py-2 rounded-lg gold-metallic-bg text-obsidian-950 text-xs font-bold"
+        >
+          Message Us
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION                                                          -->
+  <!-- ===================================================================== -->
+  <section id="top" class="hero-pattern text-white relative overflow-hidden border-b border-gold-400/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Left Column: Executive Positioning -->
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-obsidian-800 border border-gold-400/40 text-gold-300 text-xs font-semibold tracking-wider uppercase mb-6">
+            <span class="w-2 h-2 rounded-full bg-gold-400"></span>
+            <span>Remote Legal Support for U.S. Law Firms</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12]">
+            Lex Placements
+          </h1>
+          <p class="font-serif italic text-xl sm:text-2xl text-gold-400 mt-3">
+            Dedicated Legal Talent, Ready on Your U.S. Time Zone.
+          </p>
+
+          <p class="mt-6 text-base sm:text-lg lg:text-xl text-zinc-300 leading-relaxed max-w-3xl font-normal">
+            Dedicated, U.S.-hours-ready <strong class="text-white font-semibold">Paralegals</strong>, <strong class="text-white font-semibold">Case Managers</strong>, and <strong class="text-white font-semibold">Legal Intake Specialists</strong> in the Philippines—supporting U.S. law firms across legal workflows, cloud case management, and reliable home infrastructure.
+          </p>
+
+          <div class="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+            <a
+              href="#talent-bench"
+              class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl gold-metallic-bg text-obsidian-950 font-bold text-sm sm:text-base shadow-gold-glow transition-all"
+            >
+              <span>Explore Live Talent Bench</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+            <a
+              href="#request-profiles"
+              class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 text-white border border-gold-400/40 font-semibold text-sm sm:text-base transition-all"
+            >
+              <span>Request Blind Profiles</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Framed Brand Crest Showcase (Upper-Right Card) -->
+        <div class="lg:col-span-4 hidden sm:flex justify-center lg:justify-end">
+          <div class="w-full max-w-xs rounded-2xl bg-obsidian-950 border border-gold-400/35 p-7 shadow-2xl flex flex-col items-center text-center">
+            <img
+              src="1.jpg"
+              alt="Lex Placements Logo"
+              class="w-60 h-auto object-contain block rounded-lg"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div style="display:none;" class="w-60 py-6 flex-col items-center justify-center bg-obsidian-950">
+              <span class="font-sans font-extrabold text-4xl tracking-wider text-white">LEX</span>
+              <span class="font-serif text-xs tracking-[0.28em] text-white uppercase mt-1">PLACEMENTS</span>
+            </div>
+            <div class="w-16 h-px bg-gold-400/40 my-4"></div>
+            <p class="text-xs text-zinc-400 leading-relaxed">
+              Vetted Legal Operations &amp; Client Support for Boutique &amp; Multi-Office U.S. Practices
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Key Trust Strip / Stats Cards (50+ Roster) -->
+      <div class="mt-14 pt-10 border-t border-gold-400/20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+        <div class="bg-obsidian-900 border border-gold-400/25 rounded-xl p-5">
+          <div class="text-gold-400 font-serif text-2xl sm:text-3xl font-bold">48 Hours</div>
+          <div class="text-sm font-semibold text-white mt-1">Finalist Delivery</div>
+          <p class="text-xs text-zinc-400 mt-1">Review blind 1-page dossiers &amp; interview ready finalists fast.</p>
+        </div>
+        <div class="bg-obsidian-900 border border-gold-400/25 rounded-xl p-5">
+          <div class="text-gold-400 font-serif text-2xl sm:text-3xl font-bold">100% Overlap</div>
+          <div class="text-sm font-semibold text-white mt-1">EST / CST / MST / PST</div>
+          <p class="text-xs text-zinc-400 mt-1">Full synchronous shift coverage across all U.S. time zones.</p>
+        </div>
+        <div class="bg-obsidian-900 border border-gold-400/25 rounded-xl p-5">
+          <div class="text-gold-400 font-serif text-2xl sm:text-3xl font-bold">50+ Roster</div>
+          <div class="text-sm font-semibold text-white mt-1">Remote Legal Bench</div>
+          <p class="text-xs text-zinc-400 mt-1">Paralegals, Case Managers &amp; Intake Specialists across practice areas.</p>
+        </div>
+        <div class="bg-obsidian-900 border border-gold-400/25 rounded-xl p-5">
+          <div class="text-gold-400 font-serif text-2xl sm:text-3xl font-bold">100+ Mbps</div>
+          <div class="text-sm font-semibold text-white mt-1">Dual-Fiber Ready</div>
+          <p class="text-xs text-zinc-400 mt-1">Dedicated quiet home office, backup internet &amp; power.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 01: WHY U.S. LAW FIRMS PARTNER WITH US                        -->
+  <!-- ===================================================================== -->
+  <section id="why-lex" class="py-16 sm:py-24 bg-white border-b border-zinc-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-600">01 &bull; The Strategic Advantage</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian-950 mt-2">
+          Why U.S. Law Firms Partner With Us
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-zinc-600 leading-relaxed">
+          Local legal hiring is slow, expensive, and high-turnover—leaving attorneys buried in routine administrative, intake, and document-chasing work. <strong class="text-obsidian-950 font-semibold">Lex Placements</strong> gives your practice immediate access to English-proficient legal support professionals in the Philippines who integrate seamlessly into your existing cloud workflows.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+        <div class="bg-alabaster-50 rounded-2xl p-7 border border-zinc-200 shadow-executive hover:border-gold-500 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-obsidian-950 border border-gold-400/40 text-gold-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-obsidian-950">Zero Recruiting Bottlenecks</h3>
+          <p class="mt-2.5 text-sm sm:text-base text-zinc-600 leading-relaxed">
+            Skip sorting through hundreds of unqualified resumes. Review anonymized 1-page dossiers and interview ready finalists within <strong class="text-obsidian-950">48 hours</strong>.
+          </p>
+        </div>
+
+        <div class="bg-alabaster-50 rounded-2xl p-7 border border-zinc-200 shadow-executive hover:border-gold-500 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-obsidian-950 border border-gold-400/40 text-gold-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-obsidian-950">Full U.S. Time-Zone Overlap</h3>
+          <p class="mt-2.5 text-sm sm:text-base text-zinc-600 leading-relaxed">
+            Candidates work full <strong class="text-obsidian-950">EST, CST, MST, or PST</strong> business hours alongside your onshore attorneys and staff—ensuring real-time Slack, Teams, and client responsiveness.
+          </p>
+        </div>
+
+        <div class="bg-alabaster-50 rounded-2xl p-7 border border-zinc-200 shadow-executive hover:border-gold-500 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-obsidian-950 border border-gold-400/40 text-gold-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-obsidian-950">Enterprise-Ready Home Infrastructure</h3>
+          <p class="mt-2.5 text-sm sm:text-base text-zinc-600 leading-relaxed">
+            Each remote professional operates from a quiet, dedicated workspace with <strong class="text-obsidian-950">100+ Mbps primary fiber internet</strong>, backup connectivity, and uninterrupted power.
+          </p>
+        </div>
+
+        <div class="bg-alabaster-50 rounded-2xl p-7 border border-zinc-200 shadow-executive hover:border-gold-500 transition-all">
+          <div class="w-12 h-12 rounded-xl bg-obsidian-950 border border-gold-400/40 text-gold-400 flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="font-serif text-xl font-bold text-obsidian-950">Confidentiality &amp; Security First</h3>
+          <p class="mt-2.5 text-sm sm:text-base text-zinc-600 leading-relaxed">
+            NDA execution, background checks, and role-based access protocols aligned with U.S. law firm confidentiality and client-data standards.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 02 & 03: CORE ROLES WE PLACE + PRACTICE AREAS & LEGAL TECH    -->
+  <!-- ALL-BLACK (#000000) BACKGROUND SECTION                                -->
+  <!-- ===================================================================== -->
+  <section id="roles-tech" class="py-16 sm:py-24 bg-obsidian-950 text-white border-b border-gold-400/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-400">02 &bull; Core Legal Capabilities</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+          Core Roles We Place
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-zinc-300">
+          Specialized legal support professionals structured across three dedicated talent benches to relieve attorney bottlenecks from first client call through case resolution.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+        <!-- Card 1: Remote Paralegals -->
+        <div class="bg-obsidian-950 rounded-2xl border border-gold-400/35 shadow-executive-lg flex flex-col overflow-hidden hover:border-gold-400 transition-all">
+          <div class="bg-obsidian-950 px-7 py-6 border-b border-gold-400/30">
+            <span class="inline-block px-2.5 py-1 rounded bg-gold-400/15 border border-gold-400/35 text-gold-300 text-xs font-mono font-semibold tracking-wider">
+              LP-PAR BENCH
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-3">Remote Paralegals</h3>
+            <p class="text-xs text-zinc-400 mt-1">Substantive Case Prep, Drafting &amp; Discovery</p>
+          </div>
+          <div class="p-7 flex-1 flex flex-col justify-between bg-obsidian-950">
+            <ul class="space-y-3.5 text-sm text-zinc-300">
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Drafting and formatting routine pleadings, motions, discovery requests/responses, and correspondence</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Organizing discovery productions, trial binders, exhibit lists, and structured document checklists</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Compiling medical chronologies, financial disclosures, and immigration/corporate filing packets</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>E-filing preparation, docket monitoring, and legal research support</span>
+              </li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-zinc-800">
+              <button
+                type="button"
+                onclick="filterAndScrollToBench('LP-PAR')"
+                class="text-xs font-bold uppercase tracking-wider text-gold-400 hover:text-gold-300 inline-flex items-center gap-1.5 transition-colors"
+              >
+                <span>View LP-PAR Candidates</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Remote Case Managers -->
+        <div class="bg-obsidian-950 rounded-2xl border border-gold-400/35 shadow-executive-lg flex flex-col overflow-hidden hover:border-gold-400 transition-all">
+          <div class="bg-obsidian-950 px-7 py-6 border-b border-gold-400/30">
+            <span class="inline-block px-2.5 py-1 rounded bg-gold-400/15 border border-gold-400/35 text-gold-300 text-xs font-mono font-semibold tracking-wider">
+              LP-CM BENCH
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-3">Remote Case Managers</h3>
+            <p class="text-xs text-zinc-400 mt-1">Client Care, Record Retrieval &amp; Case Momentum</p>
+          </div>
+          <div class="p-7 flex-1 flex flex-col justify-between bg-obsidian-950">
+            <ul class="space-y-3.5 text-sm text-zinc-300">
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Managing client onboarding from signed retainer through active case resolution</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Conducting proactive client check-ins and status updates to reduce inbound phone interruptions</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Requesting and chasing medical records, bills, liens, police reports, and third-party documentation</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Coordinating calendars, court deadlines, mediations, and attorney task lists</span>
+              </li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-zinc-800">
+              <button
+                type="button"
+                onclick="filterAndScrollToBench('LP-CM')"
+                class="text-xs font-bold uppercase tracking-wider text-gold-400 hover:text-gold-300 inline-flex items-center gap-1.5 transition-colors"
+              >
+                <span>View LP-CM Candidates</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Legal Intake Specialists -->
+        <div class="bg-obsidian-950 rounded-2xl border border-gold-400/35 shadow-executive-lg flex flex-col overflow-hidden hover:border-gold-400 transition-all">
+          <div class="bg-obsidian-950 px-7 py-6 border-b border-gold-400/30">
+            <span class="inline-block px-2.5 py-1 rounded bg-gold-400/15 border border-gold-400/35 text-gold-300 text-xs font-mono font-semibold tracking-wider">
+              LP-INT BENCH
+            </span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-3">Legal Intake Specialists</h3>
+            <p class="text-xs text-zinc-400 mt-1">Lead Conversion, Screening &amp; Retainer Follow-Up</p>
+          </div>
+          <div class="p-7 flex-1 flex flex-col justify-between bg-obsidian-950">
+            <ul class="space-y-3.5 text-sm text-zinc-300">
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Answering inbound calls, web inquiries, and live chats with warm, empathetic client screening</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Running initial conflict checks and qualifying leads against your firm's practice criteria</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Sending, tracking, and following up on digital retainer agreements and intake questionnaires</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold-400 mt-2 shrink-0"></span>
+                <span>Logging detailed notes and scheduling attorney consultations directly in your CRM</span>
+              </li>
+            </ul>
+            <div class="mt-6 pt-5 border-t border-zinc-800">
+              <button
+                type="button"
+                onclick="filterAndScrollToBench('LP-INT')"
+                class="text-xs font-bold uppercase tracking-wider text-gold-400 hover:text-gold-300 inline-flex items-center gap-1.5 transition-colors"
+              >
+                <span>View LP-INT Candidates</span>
+                <span>&rarr;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- SECTION 03: PRACTICE AREAS & LEGAL TECH STACK (ALL-BLACK CARD) -->
+      <div class="mt-14 bg-obsidian-950 rounded-2xl border border-gold-400/35 p-7 sm:p-10 shadow-executive-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+
+          <div class="lg:col-span-5">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">03 &bull; Domain Coverage</span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-1.5">Practice Areas Supported</h3>
+            <p class="text-sm text-zinc-300 mt-2 leading-relaxed">
+              Our bench brings hands-on familiarity with high-volume U.S. plaintiff, family, business, and administrative workflows:
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-2 rounded-lg bg-obsidian-950 text-white border border-gold-400/35 text-xs sm:text-sm font-medium">Personal Injury &amp; Mass Tort</span>
+              <span class="px-3.5 py-2 rounded-lg bg-obsidian-950 text-white border border-gold-400/35 text-xs sm:text-sm font-medium">Family &amp; Domestic Relations</span>
+              <span class="px-3.5 py-2 rounded-lg bg-obsidian-950 text-white border border-gold-400/35 text-xs sm:text-sm font-medium">Immigration</span>
+              <span class="px-3.5 py-2 rounded-lg bg-obsidian-950 text-white border border-gold-400/35 text-xs sm:text-sm font-medium">Civil Litigation</span>
+              <span class="px-3.5 py-2 rounded-lg bg-obsidian-950 text-white border border-gold-400/35 text-xs sm:text-sm font-medium">Estate Planning &amp; Probate</span>
+              <span class="px-3.5 py-2 rounded-lg bg-obsidian-950 text-white border border-gold-400/35 text-xs sm:text-sm font-medium">Real Estate &amp; Business Law</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 lg:border-l lg:border-zinc-800 lg:pl-10">
+            <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400">Seamless Integration</span>
+            <h3 class="font-serif text-2xl font-bold text-white mt-1.5">Legal Software &amp; Cloud Tech Stack</h3>
+            <p class="text-sm text-zinc-300 mt-2 leading-relaxed">
+              Ready on Day 1 across leading U.S. legal practice management, research, e-filing, and VoIP platforms:
+            </p>
+            <div class="mt-5 flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-700 text-zinc-200 text-xs font-semibold">Clio</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-700 text-zinc-200 text-xs font-semibold">Filevine</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-700 text-zinc-200 text-xs font-semibold">SmartAdvocate</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-700 text-zinc-200 text-xs font-semibold">Casepeer</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-700 text-zinc-200 text-xs font-semibold">MyCase</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-700 text-zinc-200 text-xs font-semibold">PracticePanther</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-gold-400/50 text-gold-300 text-xs font-semibold">Westlaw &amp; LexisNexis</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-gold-400/50 text-gold-300 text-xs font-semibold">PACER</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-gold-400/50 text-gold-300 text-xs font-semibold">One Legal / Green Filing</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-800 text-zinc-300 text-xs font-medium">Microsoft 365</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-800 text-zinc-300 text-xs font-medium">Google Workspace</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-800 text-zinc-300 text-xs font-medium">RingCentral</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-800 text-zinc-300 text-xs font-medium">Zoom</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-800 text-zinc-300 text-xs font-medium">Slack</span>
+              <span class="px-3 py-1.5 rounded-md bg-obsidian-950 border border-zinc-800 text-zinc-300 text-xs font-medium">Microsoft Teams</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 04: FEATURED CANDIDATE ROSTER (ROLE + TIME-ZONE FILTERS)      -->
+  <!-- ===================================================================== -->
+  <section id="talent-bench" class="py-16 sm:py-24 bg-white border-b border-zinc-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-600">04 &bull; Anonymized Talent Showcase</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian-950 mt-2">
+            Featured Candidate Roster
+          </h2>
+          <p class="mt-3 text-base text-zinc-600">
+            <strong class="text-obsidian-950">Sample Live Bench</strong> &mdash; Full roster of <strong class="text-obsidian-950">50+ pre-vetted candidates</strong> available upon request. Filter by role or U.S. time zone, inspect any blind dossier, or request the 1-page PDF.
+          </p>
+        </div>
+
+        <!-- Role Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter candidate roles">
+          <button
+            type="button"
+            data-filter="ALL"
+            class="filter-tab active px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-obsidian-950 text-gold-400 border border-gold-400/40 shadow-sm transition-all"
+          >
+            All Roles (5)
+          </button>
+          <button
+            type="button"
+            data-filter="LP-PAR"
+            class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-alabaster-100 text-zinc-700 hover:bg-zinc-200 border border-transparent transition-all"
+          >
+            Paralegals (LP-PAR)
+          </button>
+          <button
+            type="button"
+            data-filter="LP-CM"
+            class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-alabaster-100 text-zinc-700 hover:bg-zinc-200 border border-transparent transition-all"
+          >
+            Case Managers (LP-CM)
+          </button>
+          <button
+            type="button"
+            data-filter="LP-INT"
+            class="filter-tab px-4 py-2.5 rounded-lg text-xs sm:text-sm font-semibold bg-alabaster-100 text-zinc-700 hover:bg-zinc-200 border border-transparent transition-all"
+          >
+            Intake Specialists (LP-INT)
+          </button>
+        </div>
+      </div>
+
+      <!-- Time-Zone Filter Bar -->
+      <div class="mt-6 pt-5 border-t border-zinc-100 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-bold uppercase tracking-wider text-zinc-500 mr-1">U.S. Shift Coverage:</span>
+          <button type="button" data-tz="ALL" class="tz-btn active px-3 py-1.5 rounded-md text-xs font-semibold bg-gold-100 text-obsidian-950 border border-gold-500/50 transition-all">
+            All Time Zones
+          </button>
+          <button type="button" data-tz="EST" class="tz-btn px-3 py-1.5 rounded-md text-xs font-semibold bg-alabaster-100 text-zinc-600 hover:bg-zinc-200 border border-transparent transition-all">
+            EST
+          </button>
+          <button type="button" data-tz="CST" class="tz-btn px-3 py-1.5 rounded-md text-xs font-semibold bg-alabaster-100 text-zinc-600 hover:bg-zinc-200 border border-transparent transition-all">
+            CST
+          </button>
+          <button type="button" data-tz="MST" class="tz-btn px-3 py-1.5 rounded-md text-xs font-semibold bg-alabaster-100 text-zinc-600 hover:bg-zinc-200 border border-transparent transition-all">
+            MST
+          </button>
+          <button type="button" data-tz="PST" class="tz-btn px-3 py-1.5 rounded-md text-xs font-semibold bg-alabaster-100 text-zinc-600 hover:bg-zinc-200 border border-transparent transition-all">
+            PST
+          </button>
+        </div>
+        <span id="bench-count-label" class="text-xs font-medium text-zinc-500">Showing 5 featured profiles</span>
+      </div>
+
+      <!-- Candidate Cards Grid -->
+      <div id="candidate-grid" class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      <!-- Full Roster Callout Banner (50+ bench breakdown & practice area availability) -->
+      <div class="mt-10 rounded-2xl bg-alabaster-50 border border-zinc-200 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <h4 class="font-serif text-lg sm:text-xl font-bold text-obsidian-950">
+            Need a Specific Practice Area?
+          </h4>
+          <p class="text-sm text-zinc-600 mt-1">
+            We cover all practice areas and have qualified candidates available to fill the specific practice areas your firm prefers.
+          </p>
+        </div>
+        <a
+          href="#request-profiles"
+          class="shrink-0 inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-obsidian-950 hover:bg-obsidian-800 text-gold-400 border border-gold-400/40 text-sm font-semibold transition-all"
+        >
+          <span>Request Custom Match</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 05: FLEXIBLE ENGAGEMENT MODELS (ALL-BLACK PARTNERSHIP STRUC.) -->
+  <!-- ===================================================================== -->
+  <section id="engagement" class="py-16 sm:py-24 bg-obsidian-950 text-white border-b border-gold-400/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-400">05 &bull; Partnership Structures</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">
+          Flexible Engagement Models
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-zinc-300">
+          Choose the structure that aligns with your firm's internal operations, budget preferences, and long-term staffing roadmap.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+        <!-- Direct One-Time Placement (Highlighted / Featured Card) -->
+        <div class="bg-obsidian-950 text-white rounded-2xl border-2 border-gold-400/75 shadow-executive-lg p-8 sm:p-10 flex flex-col justify-between relative ring-1 ring-gold-400/30">
+          <div>
+            <div class="flex items-center justify-between gap-4">
+              <span class="px-3 py-1 rounded-full gold-metallic-bg text-obsidian-950 text-xs font-bold uppercase tracking-wider">
+                Option A &bull; Featured
+              </span>
+              <span class="text-xs font-semibold text-gold-300">Zero Recurring Agency Markup</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-4">
+              Direct One-Time Placement
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-zinc-300 leading-relaxed">
+              <strong class="text-white">Best For:</strong> Firms that want to hire and manage their remote team member directly long-term as an integrated part of their core staff.
+            </p>
+
+            <div class="mt-7 pt-6 border-t border-zinc-800 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-6 h-6 rounded-full bg-gold-400/20 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-white">How It Works</div>
+                  <p class="text-sm text-zinc-300 mt-0.5">
+                    Pay a simple, transparent one-time placement fee upon hire; your firm contracts with and pays the candidate directly with zero recurring agency markup.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-6 h-6 rounded-full bg-gold-400/20 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-white">Replacement Guarantee</div>
+                  <p class="text-sm text-zinc-300 mt-0.5">
+                    Includes a free replacement guarantee during the initial onboarding window to protect your investment.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-zinc-800">
+            <button
+              type="button"
+              onclick="selectEngagementAndScroll('Direct One-Time Placement')"
+              class="w-full py-3.5 px-5 rounded-xl gold-metallic-bg text-obsidian-950 font-bold text-sm shadow-gold-glow transition-all"
+            >
+              Inquire About Direct Placement
+            </button>
+          </div>
+        </div>
+
+        <!-- Managed Hourly Staffing (Secondary / Standard Card on #000000 Background) -->
+        <div class="bg-obsidian-950 text-white rounded-2xl border border-gold-400/30 shadow-executive p-8 sm:p-10 flex flex-col justify-between hover:border-gold-400/50 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-4">
+              <span class="px-3 py-1 rounded-full bg-obsidian-800 border border-zinc-700 text-zinc-300 text-xs font-bold uppercase tracking-wider">
+                Option B
+              </span>
+              <span class="text-xs font-semibold text-zinc-400">Zero Cross-Border Admin</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-white mt-4">
+              Managed Hourly Staffing
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-zinc-300 leading-relaxed">
+              <strong class="text-white">Best For:</strong> Firms that want plug-and-play legal capacity with zero international payroll, compliance, or HR administration.
+            </p>
+
+            <div class="mt-7 pt-6 border-t border-zinc-800 space-y-4">
+              <div class="flex items-start gap-3.5">
+                <div class="w-6 h-6 rounded-full bg-gold-400/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-white">How It Works</div>
+                  <p class="text-sm text-zinc-300 mt-0.5">
+                    Pay a straightforward monthly or bi-weekly invoice; Lex Placements handles contractor administration, payouts, and ongoing operational continuity.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-6 h-6 rounded-full bg-gold-400/15 text-gold-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-white">Continuity &amp; Rapid Replacement</div>
+                  <p class="text-sm text-zinc-300 mt-0.5">
+                    Rapid bench replacement at no extra cost if your caseload shifts or staffing needs evolve.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-zinc-800">
+            <button
+              type="button"
+              onclick="selectEngagementAndScroll('Managed Hourly Staffing')"
+              class="w-full py-3.5 px-5 rounded-xl border border-gold-400/45 text-gold-300 hover:bg-gold-400/15 hover:text-white font-semibold text-sm transition-all"
+            >
+              Inquire About Managed Staffing
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 06: READY TO REVIEW BLIND PROFILES                            -->
+  <!-- ===================================================================== -->
+  <section id="request-profiles" class="py-16 sm:py-24 bg-white border-b border-zinc-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="max-w-3xl">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-gold-600">06 &bull; Direct Consultation</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-obsidian-950 mt-2">
+          Ready to Review Blind Profiles?
+        </h2>
+        <p class="mt-4 text-base sm:text-lg text-zinc-600">
+          Tell us the role, practice area, and time zone you need covered, and we will send 2&ndash;3 anonymized 1-page candidate dossiers within <strong class="text-obsidian-950">24 hours</strong>&mdash;with zero obligation.
+        </p>
+      </div>
+
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+        <!-- Interactive Blind Profile Request Builder (7 Columns) -->
+        <div class="lg:col-span-7 bg-alabaster-50 rounded-2xl border border-zinc-200 p-7 sm:p-9 shadow-executive">
+          <h3 class="font-serif text-xl font-bold text-obsidian-950">
+            Request Anonymized Candidate Dossiers
+          </h3>
+          <p class="text-xs sm:text-sm text-zinc-500 mt-1">
+            Configure your firm's needs below to generate a ready-to-send email brief to <strong class="text-obsidian-950">lexplacements88@gmail.com</strong> or copy it to clipboard.
+          </p>
+
+          <form id="profile-request-form" class="mt-6 space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="req-role" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-2">
+                  Role Needed
+                </label>
+                <select
+                  id="req-role"
+                  class="w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-obsidian-950 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-400/25"
+                >
+                  <option value="Remote Paralegal (LP-PAR)">Remote Paralegal (LP-PAR)</option>
+                  <option value="Remote Case Manager (LP-CM)">Remote Case Manager (LP-CM)</option>
+                  <option value="Legal Intake Specialist (LP-INT)">Legal Intake Specialist (LP-INT)</option>
+                  <option value="Multi-Role / Overflow Support">Multi-Role / Overflow Support</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="req-practice" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-2">
+                  Practice Area
+                </label>
+                <select
+                  id="req-practice"
+                  class="w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-obsidian-950 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-400/25"
+                >
+                  <option value="Personal Injury & Mass Tort">Personal Injury &amp; Mass Tort</option>
+                  <option value="Family & Domestic Relations">Family &amp; Domestic Relations</option>
+                  <option value="Immigration Law">Immigration Law</option>
+                  <option value="Civil Litigation">Civil Litigation</option>
+                  <option value="Estate Planning & Probate">Estate Planning &amp; Probate</option>
+                  <option value="Real Estate & Business Law">Real Estate &amp; Business Law</option>
+                  <option value="General / Multi-Practice">General / Multi-Practice</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="req-timezone" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-2">
+                  U.S. Time Zone Overlap
+                </label>
+                <select
+                  id="req-timezone"
+                  class="w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-obsidian-950 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-400/25"
+                >
+                  <option value="Eastern Time (EST)">Eastern Time (EST)</option>
+                  <option value="Central Time (CST)">Central Time (CST)</option>
+                  <option value="Mountain Time (MST)">Mountain Time (MST)</option>
+                  <option value="Pacific Time (PST)">Pacific Time (PST)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="req-engagement" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-2">
+                  Engagement Preference
+                </label>
+                <select
+                  id="req-engagement"
+                  class="w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-obsidian-950 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-400/25"
+                >
+                  <option value="Direct One-Time Placement" selected>Direct One-Time Placement (Recommended)</option>
+                  <option value="Managed Hourly Staffing">Managed Hourly Staffing</option>
+                  <option value="Open to Either Model">Open to Either Model</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="req-firm" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-2">
+                  Your Name &amp; Law Firm
+                </label>
+                <input
+                  type="text"
+                  id="req-firm"
+                  placeholder="e.g., Sarah Jenkins, Partner at Sterling Law"
+                  class="w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm text-obsidian-950 placeholder:text-zinc-400 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-400/25"
+                />
+              </div>
+
+              <div>
+                <label for="req-candidate-id" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-2">
+                  Specific Candidate ID <span class="text-zinc-400 font-normal">(Optional)</span>
+                </label>
+                <input
+                  type="text"
+                  id="req-candidate-id"
+                  placeholder="e.g., LP-PAR-001"
+                  class="w-full rounded-xl border border-zinc-300 bg-white px-4 py-3 text-sm font-mono text-obsidian-950 placeholder:text-zinc-400 focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-400/25"
+                />
+              </div>
+            </div>
+
+            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+              <button
+                type="submit"
+                class="flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-obsidian-950 hover:bg-obsidian-800 text-gold-400 border border-gold-400/35 font-semibold text-sm shadow-sm transition-all"
+              >
+                <svg class="w-4 h-4 text-gold-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+                <span>Prepare Dossier Request</span>
+              </button>
+
+              <button
+                type="button"
+                id="copy-request-btn"
+                class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl border border-zinc-300 bg-white hover:bg-zinc-50 text-obsidian-950 font-semibold text-sm transition-all"
+              >
+                <svg class="w-4 h-4 text-zinc-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3" />
+                </svg>
+                <span>Copy Summary</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Instant Confirmation / Generated Summary Panel -->
+          <div id="request-confirmation" class="hidden mt-6 rounded-xl bg-white border border-gold-500 p-5 shadow-sm">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-2 text-obsidian-950 font-bold text-sm">
+                <span class="w-2.5 h-2.5 rounded-full bg-gold-500"></span>
+                <span>Dossier Request Ready (To: lexplacements88@gmail.com)</span>
+              </div>
+              <button type="button" onclick="document.getElementById('request-confirmation').classList.add('hidden')" class="text-xs text-zinc-400 hover:text-zinc-700">
+                Dismiss
+              </button>
+            </div>
+            <pre id="generated-inquiry-text" class="mt-3 p-3.5 rounded-lg bg-alabaster-50 border border-zinc-200 text-xs text-zinc-700 whitespace-pre-wrap font-sans leading-relaxed"></pre>
+            <div class="mt-4 flex flex-wrap items-center gap-3">
+              <a
+                id="mailto-launch-link"
+                href="#"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-lg gold-metallic-bg text-obsidian-950 text-xs font-bold transition-colors"
+              >
+                <span>Send to lexplacements88@gmail.com</span>
+                <span>&rarr;</span>
+              </a>
+              <button
+                type="button"
+                onclick="copyGeneratedText()"
+                class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg border border-zinc-300 text-obsidian-950 hover:bg-zinc-50 text-xs font-semibold transition-colors"
+              >
+                <span>Copy to Clipboard</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Founder & Principal Recruiter Contact Card (5 Columns) -->
+        <div class="lg:col-span-5 bg-obsidian-950 text-white rounded-2xl border border-gold-400/35 p-7 sm:p-9 shadow-executive-lg">
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-xl gold-metallic-bg text-obsidian-950 font-serif font-bold text-xl flex items-center justify-center shadow-md shrink-0">
+                JB
+              </div>
+              <div>
+                <span class="text-[11px] uppercase tracking-[0.2em] text-gold-400 font-bold block">
+                  Founder Contact
+                </span>
+                <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-0.5">
+                  John Xyle Mark Bauso
+                </h3>
+                <p class="text-xs sm:text-sm text-zinc-300">
+                  Founder &amp; Principal Recruiter, <strong class="text-white">Lex Placements</strong>
+                </p>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              id="open-edit-contact-btn"
+              title="Customize Founder Email, LinkedIn, and Calendly links"
+              class="p-2 rounded-lg bg-obsidian-800 hover:bg-obsidian-700 text-zinc-300 hover:text-gold-400 border border-gold-400/25 transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+              </svg>
+            </button>
+          </div>
+
+          <p class="mt-5 text-sm text-zinc-300 leading-relaxed border-t border-zinc-800 pt-5">
+            Every candidate shortlist is personally curated to match your practice area, case management stack, and U.S. office hours. Connect directly with the founder or schedule a brief 15-minute discovery call.
+          </p>
+
+          <div class="mt-6 space-y-3.5">
+            <!-- Founder Direct Email -->
+            <div class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 border border-zinc-800 hover:border-gold-400/45 transition-all gap-2">
+              <a
+                id="display-email-link"
+                href="mailto:jxmblegal@gmail.com"
+                class="flex items-center gap-3 min-w-0 flex-1 group"
+              >
+                <div class="w-9 h-9 rounded-lg bg-gold-400/15 text-gold-400 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-[11px] uppercase tracking-wider text-zinc-400">Founder Email</div>
+                  <div id="display-email-text" class="text-sm font-semibold text-white truncate group-hover:text-gold-300 transition-colors">jxmblegal@gmail.com</div>
+                </div>
+              </a>
+              <button
+                type="button"
+                onclick="copyTextValue(getSavedContactLinks().email, 'Founder email copied!')"
+                class="px-2.5 py-1.5 rounded-md bg-obsidian-800 hover:bg-obsidian-700 text-zinc-300 hover:text-gold-400 text-[11px] font-semibold border border-zinc-700 transition-colors shrink-0"
+              >
+                Copy
+              </button>
+            </div>
+
+            <!-- Founder LinkedIn Profile -->
+            <a
+              id="display-linkedin-link"
+              href="https://www.linkedin.com/in/john-xyle-mark-bauso-8b259344b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-between p-3.5 rounded-xl bg-obsidian-900 hover:bg-obsidian-800 border border-zinc-800 hover:border-gold-400/45 transition-all group"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-9 h-9 rounded-lg bg-gold-400/15 text-gold-400 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-[11px] uppercase tracking-wider text-zinc-400">LinkedIn Executive Profile</div>
+                  <div id="display-linkedin-text" class="text-sm font-semibold text-white truncate group-hover:text-gold-300 transition-colors">linkedin.com/in/john-xyle-mark-bauso-8b259344b</div>
+                </div>
+              </div>
+              <span class="text-xs text-gold-400 group-hover:translate-x-0.5 transition-transform">&nearr;</span>
+            </a>
+
+            <!-- Calendly 15-Minute Discovery Call -->
+            <a
+              id="display-calendly-link"
+              href="https://calendly.com/lexplacements88/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="flex items-center justify-between p-4 rounded-xl gold-metallic-bg text-obsidian-950 shadow-gold-glow transition-all group"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <div class="w-9 h-9 rounded-lg bg-obsidian-950/15 text-obsidian-950 flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                  </svg>
+                </div>
+                <div class="min-w-0">
+                  <div class="text-[11px] uppercase tracking-wider text-obsidian-900 font-bold">15-Minute Discovery Call</div>
+                  <div id="display-calendly-text" class="text-sm font-extrabold text-obsidian-950 truncate">Schedule Discovery Call on Calendly</div>
+                </div>
+              </div>
+              <span class="text-sm font-extrabold group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+            </a>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-zinc-800 flex items-center justify-between text-xs text-zinc-400">
+            <span>Serving U.S. Law Firms Nationwide</span>
+            <button
+              type="button"
+              onclick="document.getElementById('open-edit-contact-btn').click()"
+              class="text-gold-400 hover:text-gold-300 underline underline-offset-2"
+            >
+              Edit Links
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- JET-BLACK EXECUTIVE FOOTER (LOGO RIGHT NEXT TO LEX PLACEMENTS)      -->
+  <!-- ===================================================================== -->
+  <footer class="bg-obsidian-950 text-zinc-400 py-10 border-t border-gold-400/25">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3">
+        <!-- Logo right next to Lex Placements -->
+        <div class="flex items-center gap-2.5">
+          <img
+            src="1.jpg"
+            alt="Lex Placements Logo"
+            class="h-12 w-auto object-contain rounded"
+            onerror="this.style.display='none';"
+          />
+          <span class="font-serif text-white font-bold text-base sm:text-lg tracking-wide">Lex Placements</span>
+        </div>
+        <span class="text-zinc-700 hidden sm:inline">|</span>
+        <span class="text-xs text-zinc-400">Remote Legal Support for U.S. Law Firms</span>
+      </div>
+      <div class="flex flex-wrap items-center gap-5 text-xs">
+        <button type="button" onclick="openContactWidgetModal()" class="hover:text-gold-400 transition-colors">Message Us</button>
+        <a href="#top" class="hover:text-gold-400 transition-colors">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- LOWER-RIGHT FLOATING "MESSAGE US" BUTTON                              -->
+  <!-- ===================================================================== -->
+  <button
+    type="button"
+    id="floating-contact-btn"
+    onclick="openContactWidgetModal()"
+    aria-label="Open Message Us Contact Drawer"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 px-5 py-3.5 rounded-full gold-metallic-bg text-obsidian-950 font-bold text-sm shadow-2xl border border-gold-300/60 hover:scale-[1.02] active:scale-[0.99] transition-all"
+  >
+    <svg class="w-5 h-5 text-obsidian-950 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+    </svg>
+    <span>Message Us</span>
+  </button>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 0: LOWER-RIGHT CONTACT US & QUICK MESSAGE MODAL                 -->
+  <!-- ===================================================================== -->
+  <div
+    id="contact-widget-modal"
+    class="hidden fixed inset-0 z-50 overflow-y-auto bg-obsidian-950/80 backdrop-blur-sm p-4 sm:p-6 flex items-end sm:items-center justify-end sm:justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="contact-widget-title"
+  >
+    <div class="bg-white rounded-2xl max-w-lg w-full border border-zinc-200 shadow-2xl overflow-hidden">
+      <div class="bg-obsidian-950 px-6 py-5 flex items-center justify-between border-b border-gold-400/35">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-lg gold-metallic-bg text-obsidian-950 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8 10h.01M12 10h.01M16 10h.01M9 16H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-5l-5 5v-5z" />
+            </svg>
+          </div>
+          <div>
+            <h3 id="contact-widget-title" class="font-serif text-xl font-bold text-white">
+              Contact Lex Placements
+            </h3>
+            <p class="text-xs text-zinc-400">Agency channels, founder contact &amp; quick message</p>
+          </div>
+        </div>
+        <button
+          type="button"
+          id="close-contact-widget-btn"
+          aria-label="Close Contact Us modal"
+          class="p-1.5 rounded-lg text-zinc-400 hover:text-gold-400 hover:bg-obsidian-800 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 space-y-5">
+        <!-- Agency & Founder Email Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="p-3.5 rounded-xl bg-alabaster-50 border border-zinc-200 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-zinc-500">Agency Email</div>
+              <a href="mailto:lexplacements88@gmail.com" class="text-xs font-bold text-obsidian-950 hover:text-gold-600 truncate block mt-0.5">
+                lexplacements88@gmail.com
+              </a>
+            </div>
+            <button
+              type="button"
+              onclick="copyTextValue('lexplacements88@gmail.com', 'Agency email copied!')"
+              class="px-2.5 py-1 rounded-md bg-white hover:bg-obsidian-950 text-obsidian-950 hover:text-gold-400 border border-zinc-300 text-[11px] font-semibold transition-colors shrink-0"
+            >
+              Copy
+            </button>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-alabaster-50 border border-zinc-200 flex items-center justify-between gap-2">
+            <div class="min-w-0">
+              <div class="text-[10px] font-bold uppercase tracking-wider text-zinc-500">Founder: John Xyle Mark Bauso</div>
+              <a id="widget-founder-email-link" href="mailto:jxmblegal@gmail.com" class="text-xs font-bold text-obsidian-950 hover:text-gold-600 truncate block mt-0.5">
+                jxmblegal@gmail.com
+              </a>
+            </div>
+            <button
+              type="button"
+              onclick="copyTextValue(getSavedContactLinks().email, 'Founder email copied!')"
+              class="px-2.5 py-1 rounded-md bg-white hover:bg-obsidian-950 text-obsidian-950 hover:text-gold-400 border border-zinc-300 text-[11px] font-semibold transition-colors shrink-0"
+            >
+              Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- Social & Discovery Call Links -->
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <a
+            href="https://www.facebook.com/profile.php?id=61573024976126"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded-lg bg-obsidian-950 text-white hover:text-gold-400 font-semibold transition-colors"
+          >
+            Facebook: Lex Placements &nearr;
+          </a>
+          <a
+            href="https://www.instagram.com/lex_placements/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded-lg bg-obsidian-950 text-white hover:text-gold-400 font-semibold transition-colors"
+          >
+            Instagram: @lex_placements &nearr;
+          </a>
+          <a
+            id="widget-linkedin-link"
+            href="https://www.linkedin.com/in/john-xyle-mark-bauso-8b259344b/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded-lg bg-alabaster-100 border border-zinc-300 text-obsidian-950 hover:border-gold-500 font-semibold transition-colors"
+          >
+            LinkedIn &nearr;
+          </a>
+          <a
+            id="widget-calendly-link"
+            href="https://calendly.com/lexplacements88/30min"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-3 py-1.5 rounded-lg gold-metallic-bg text-obsidian-950 font-bold transition-colors"
+          >
+            15-Min Calendly Call &nearr;
+          </a>
+        </div>
+
+        <!-- Quick Direct Message Form -->
+        <form id="quick-message-form" class="pt-4 border-t border-zinc-200 space-y-3.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-obsidian-950">Send a Quick Message</div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <input
+              type="text"
+              id="qm-name"
+              required
+              placeholder="Your Name / Law Firm"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm text-obsidian-950 placeholder:text-zinc-400 focus:border-gold-500 focus:outline-none"
+            />
+            <input
+              type="email"
+              id="qm-email"
+              required
+              placeholder="Your Email Address"
+              class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm text-obsidian-950 placeholder:text-zinc-400 focus:border-gold-500 focus:outline-none"
+            />
+          </div>
+          <textarea
+            id="qm-body"
+            rows="3"
+            required
+            placeholder="Tell us what legal support role, practice area, or time zone you're looking for..."
+            class="w-full rounded-xl border border-zinc-300 px-3.5 py-2.5 text-sm text-obsidian-950 placeholder:text-zinc-400 focus:border-gold-500 focus:outline-none"
+          ></textarea>
+          <div class="flex items-center justify-end gap-2.5">
+            <button
+              type="button"
+              onclick="copyQuickMessage()"
+              class="px-4 py-2.5 rounded-xl border border-zinc-300 text-obsidian-950 hover:bg-alabaster-50 text-xs font-semibold transition-colors"
+            >
+              Copy Message
+            </button>
+            <button
+              type="submit"
+              class="px-5 py-2.5 rounded-xl gold-metallic-bg text-obsidian-950 text-xs font-bold shadow-sm transition-all"
+            >
+              Open Email Client &rarr;
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 1: CANDIDATE FULL BLIND DOSSIER SUMMARY MODAL                   -->
+  <!-- ===================================================================== -->
+  <div
+    id="dossier-modal"
+    class="hidden fixed inset-0 z-50 overflow-y-auto bg-obsidian-950/80 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-candidate-title"
+  >
+    <div class="bg-white rounded-2xl max-w-2xl w-full border border-zinc-200 shadow-2xl overflow-hidden">
+      <div class="bg-obsidian-950 px-6 sm:px-8 py-6 flex items-start justify-between gap-4 border-b border-gold-400/35">
+        <div>
+          <div class="flex items-center gap-2.5">
+            <span id="modal-candidate-id" class="px-2.5 py-1 rounded gold-metallic-bg text-obsidian-950 font-mono text-xs font-bold">
+              LP-PAR-001
+            </span>
+            <span id="modal-candidate-category" class="text-xs uppercase tracking-widest text-gold-300 font-semibold">
+              Paralegal Bench
+            </span>
+          </div>
+          <h3 id="modal-candidate-title" class="font-serif text-2xl font-bold text-white mt-2.5">
+            Senior Litigation &amp; Personal Injury Paralegal
+          </h3>
+        </div>
+        <button
+          type="button"
+          id="close-dossier-modal"
+          aria-label="Close modal"
+          class="p-2 rounded-lg text-zinc-400 hover:text-gold-400 hover:bg-obsidian-800 transition-colors"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="p-6 sm:p-8 space-y-6">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="p-3.5 rounded-xl bg-alabaster-50 border border-zinc-200">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Time-Zone Overlap</div>
+            <div id="modal-candidate-tz" class="text-sm font-bold text-obsidian-950 mt-0.5">EST / CST / PST</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-alabaster-50 border border-zinc-200">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">English Fluency</div>
+            <div class="text-sm font-bold text-obsidian-950 mt-0.5">Fluent Business English</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-alabaster-50 border border-zinc-200">
+            <div class="text-[11px] uppercase tracking-wider text-zinc-500 font-semibold">Connectivity</div>
+            <div class="text-sm font-bold text-obsidian-950 mt-0.5">100+ Mbps Dual Fiber</div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold-600">Executive Profile Summary</h4>
+          <p id="modal-candidate-summary" class="mt-2 text-sm text-zinc-700 leading-relaxed"></p>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold-600">Core Legal Competencies &amp; Deliverables</h4>
+          <ul id="modal-candidate-bullets" class="mt-2.5 space-y-2 text-sm text-zinc-700"></ul>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-gold-600">Verified Software &amp; Platforms</h4>
+          <div id="modal-candidate-tools" class="mt-2.5 flex flex-wrap gap-2"></div>
+        </div>
+      </div>
+
+      <div class="bg-alabaster-50 px-6 sm:px-8 py-4 border-t border-zinc-200 flex flex-col sm:flex-row items-center justify-between gap-3">
+        <span class="text-xs text-zinc-500">Full 1-page anonymized PDF dossier available upon request.</span>
+        <div class="flex items-center gap-3 w-full sm:w-auto">
+          <button
+            type="button"
+            id="modal-close-secondary"
+            class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl border border-zinc-300 text-zinc-700 hover:bg-white text-xs font-semibold"
+          >
+            Close
+          </button>
+          <button
+            type="button"
+            id="modal-request-pdf-btn"
+            class="flex-1 sm:flex-initial px-5 py-2.5 rounded-xl gold-metallic-bg text-obsidian-950 text-xs font-bold shadow-sm"
+          >
+            Request Blind PDF &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: EDIT FOUNDER CONTACT LINKS (SAVES TO LOCALSTORAGE)           -->
+  <!-- ===================================================================== -->
+  <div
+    id="edit-contact-modal"
+    class="hidden fixed inset-0 z-50 overflow-y-auto bg-obsidian-950/80 backdrop-blur-sm p-4 sm:p-6 flex items-center justify-center"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="edit-contact-title"
+  >
+    <div class="bg-white rounded-2xl max-w-lg w-full border border-zinc-200 shadow-2xl overflow-hidden">
+      <div class="bg-obsidian-950 px-6 py-5 flex items-center justify-between border-b border-gold-400/35">
+        <div>
+          <h3 id="edit-contact-title" class="font-serif text-xl font-bold text-white">
+            Customize Founder Contact Links
+          </h3>
+          <p class="text-xs text-zinc-400 mt-0.5">Saved automatically in your browser for live sharing.</p>
+        </div>
+        <button type="button" id="close-edit-contact-btn" class="p-1.5 rounded-lg text-zinc-400 hover:text-gold-400">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="edit-contact-form" class="p-6 space-y-4">
+        <div>
+          <label for="input-business-email" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-1.5">
+            Founder Email Address
+          </label>
+          <input
+            type="email"
+            id="input-business-email"
+            required
+            placeholder="jxmblegal@gmail.com"
+            class="w-full rounded-xl border border-zinc-300 px-4 py-2.5 text-sm text-obsidian-950 focus:border-gold-500 focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="input-linkedin-url" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-1.5">
+            LinkedIn Profile URL
+          </label>
+          <input
+            type="url"
+            id="input-linkedin-url"
+            required
+            placeholder="https://www.linkedin.com/in/john-xyle-mark-bauso-8b259344b/"
+            class="w-full rounded-xl border border-zinc-300 px-4 py-2.5 text-sm text-obsidian-950 focus:border-gold-500 focus:outline-none"
+          />
+        </div>
+
+        <div>
+          <label for="input-calendly-url" class="block text-xs font-bold uppercase tracking-wider text-obsidian-950 mb-1.5">
+            Calendly / Booking Link
+          </label>
+          <input
+            type="url"
+            id="input-calendly-url"
+            required
+            placeholder="https://calendly.com/lexplacements88/30min"
+            class="w-full rounded-xl border border-zinc-300 px-4 py-2.5 text-sm text-obsidian-950 focus:border-gold-500 focus:outline-none"
+          />
+        </div>
+
+        <div class="pt-3 flex items-center justify-end gap-3 border-t border-zinc-100">
+          <button
+            type="button"
+            id="cancel-edit-contact-btn"
+            class="px-4 py-2.5 rounded-xl border border-zinc-300 text-xs font-semibold text-zinc-700 hover:bg-zinc-50"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            class="px-5 py-2.5 rounded-xl gold-metallic-bg text-obsidian-950 text-xs font-bold"
+          >
+            Save Contact Details
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TOAST NOTIFICATION BANNER (POSITIONED ABOVE LOWER-RIGHT MESSAGE BTN)  -->
+  <!-- ===================================================================== -->
+  <div
+    id="toast-banner"
+    class="hidden fixed bottom-24 right-5 z-50 bg-obsidian-950 text-white px-5 py-3.5 rounded-xl shadow-xl border border-gold-400/50 flex items-center gap-3 text-sm font-medium"
+  >
+    <span class="w-2.5 h-2.5 rounded-full bg-gold-400"></span>
+    <span id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE APPLICATION SCRIPT                                        -->
+  <!-- ===================================================================== -->
+  <script>
+    const AGENCY_EMAIL = 'lexplacements88@gmail.com';
+
+    // Featured Candidate Bench Data with time-zone coverage flags
+    const CANDIDATES = [
+      {
+        id: 'LP-PAR-001',
+        category: 'LP-PAR',
+        categoryLabel: 'Paralegal Bench',
+        title: 'Senior Litigation & Personal Injury Paralegal',
+        practiceArea: 'Personal Injury & Mass Tort',
+        timezone: 'Full EST / CST / PST Availability',
+        timezones: ['EST', 'CST', 'PST'],
+        strengthsSummary: 'Medical record chronologies, discovery indexing, demand package prep, Clio & SmartAdvocate. Full EST/CST/PST availability.',
+        executiveSummary: 'Detail-oriented litigation and personal injury paralegal experienced in high-volume pre-suit and active litigation case management for U.S. plaintiff firms. Excels at transforming complex hospital and provider records into clean medical chronologies and structured demand packages.',
+        bullets: [
+          'Builds comprehensive medical record chronologies, treatment timelines, and billing summaries',
+          'Indexes discovery productions, drafts routine discovery responses, and organizes trial/mediation binders',
+          'Prepares pre-litigation demand packages and coordinates lien/subrogation documentation',
+          'Experienced working synchronously across EST, CST, and PST U.S. litigation teams'
+        ],
+        tools: ['Clio', 'SmartAdvocate', 'Microsoft 365', 'Adobe Acrobat Pro', 'PACER']
+      },
+      {
+        id: 'LP-PAR-004',
+        category: 'LP-PAR',
+        categoryLabel: 'Paralegal Bench',
+        title: 'Family Law & Domestic Relations Paralegal',
+        practiceArea: 'Family & Domestic Relations',
+        timezone: 'Full U.S. Business Hours (EST / CST / MST / PST)',
+        timezones: ['EST', 'CST', 'MST', 'PST'],
+        strengthsSummary: 'Financial affidavit checklists, parenting plan/divorce drafting prep, high-touch client follow-ups, MyCase & Clio. Full U.S. hours.',
+        executiveSummary: 'Empathetic, highly organized family law paralegal adept at supporting divorce, custody, and support matters. Keeps financial disclosures and document checklists moving forward smoothly while attorneys are in court or mediation.',
+        bullets: [
+          'Manages mandatory financial affidavit checklists, bank/tax statement organization, and asset schedules',
+          'Drafts routine petitions, parenting plans, marital settlement templates, and court notices for attorney review',
+          'Conducts warm, structured client follow-ups to gather missing disclosure documents on deadline',
+          'Maintains clean matter folders and court calendar reminders in MyCase and Clio'
+        ],
+        tools: ['MyCase', 'Clio', 'Microsoft Word', 'Google Workspace', 'Zoom']
+      },
+      {
+        id: 'LP-PAR-007',
+        category: 'LP-PAR',
+        categoryLabel: 'Paralegal Bench',
+        title: 'Business & Family Immigration Paralegal',
+        practiceArea: 'Immigration',
+        timezone: 'Full U.S. Business Hours (EST / CST / PST)',
+        timezones: ['EST', 'CST', 'PST'],
+        strengthsSummary: 'USCIS form preparation (I-130, I-485, I-765, N-400, H-1B/L-1 packets), RFE document checklists, bilingual support. Full U.S. hours.',
+        executiveSummary: 'Precision-driven immigration paralegal experienced in assembling family-based and employment-based USCIS filing packets. Known for thorough RFE evidence checklists and clear, supportive client communication.',
+        bullets: [
+          'Prepares draft USCIS forms including I-130, I-485, I-765, I-131, N-400, and H-1B/L-1 supporting packets',
+          'Audits civil documents, translations, affidavits of support, and RFE response checklists',
+          'Tracks priority dates, receipt notices, biometrics appointments, and filing deadlines',
+          'Provides warm, bilingual client intake and document-collection assistance'
+        ],
+        tools: ['Docketwise / Clio', 'Microsoft 365', 'Google Workspace', 'Adobe Acrobat Pro', 'RingCentral']
+      },
+      {
+        id: 'LP-CM-001',
+        category: 'LP-CM',
+        categoryLabel: 'Case Manager Bench',
+        title: 'Legal Case Manager & Client Relations Specialist',
+        practiceArea: 'Personal Injury & Civil Litigation',
+        timezone: 'Full U.S. Business Hours (EST / CST / MST / PST)',
+        timezones: ['EST', 'CST', 'MST', 'PST'],
+        strengthsSummary: 'End-to-end client onboarding, provider/record follow-ups, deadline tracking, calm empathetic communication. Full U.S. hours.',
+        executiveSummary: 'Proactive legal case manager dedicated to keeping clients informed and third-party record requests moving from signed retainer through settlement or litigation handoff.',
+        bullets: [
+          'Leads structured client onboarding calls, welcome packets, and regular 14/30-day client check-ins',
+          'Requests and systematically chases medical records, itemized bills, police reports, and insurance declarations',
+          'Maintains real-time case status notes, statute-of-limitations reminders, and attorney task queues',
+          'Reduces inbound status-inquiry calls to attorneys through consistent, empathetic client updates'
+        ],
+        tools: ['Filevine', 'Casepeer', 'Clio', 'RingCentral', 'Slack']
+      },
+      {
+        id: 'LP-INT-001',
+        category: 'LP-INT',
+        categoryLabel: 'Intake Specialist Bench',
+        title: 'Legal Intake & Consultation Coordinator',
+        practiceArea: 'Multi-Practice / Plaintiff & Family',
+        timezone: 'Full U.S. Business Hours (EST / CST / MST / PST)',
+        timezones: ['EST', 'CST', 'MST', 'PST'],
+        strengthsSummary: 'High-conversion inbound lead screening, conflict checks, retainer follow-up sequences, RingCentral & CRM management. Full U.S. hours.',
+        executiveSummary: 'Responsive, high-conversion legal intake coordinator trained to capture every inbound call, web inquiry, and live chat lead with professionalism, empathy, and speed.',
+        bullets: [
+          'Answers inbound calls and web leads promptly using firm-approved qualification scripts',
+          'Runs initial conflict checks, captures incident/matter summaries, and flags urgent deadlines',
+          'Sends digital fee agreements and conducts disciplined follow-up sequences until retainers are signed',
+          'Schedules qualified consultations directly onto attorney calendars and logs clean CRM records'
+        ],
+        tools: ['RingCentral', 'Clio Grow', 'Lawmatics / CRM', 'Microsoft Teams', 'Google Workspace']
+      }
+    ];
+
+    let activeFilter = 'ALL';
+    let activeTimezone = 'ALL';
+    let selectedModalCandidate = null;
+
+    // Render Candidate Cards based on role & time-zone filters
+    function renderCandidates() {
+      const grid = document.getElementById('candidate-grid');
+      const countLabel = document.getElementById('bench-count-label');
+      if (!grid) return;
+
+      const filtered = CANDIDATES.filter(c => {
+        const matchesRole = activeFilter === 'ALL' || c.category === activeFilter;
+        const matchesTz = activeTimezone === 'ALL' || c.timezones.includes(activeTimezone);
+        return matchesRole && matchesTz;
+      });
+
+      if (countLabel) {
+        const tzText = activeTimezone === 'ALL' ? 'all U.S. time zones' : `${activeTimezone} coverage`;
+        countLabel.textContent = `Showing ${filtered.length} profile${filtered.length === 1 ? '' : 's'} (${tzText})`;
+      }
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full rounded-2xl bg-alabaster-50 border border-zinc-200 p-8 text-center">
+            <p class="text-sm font-semibold text-obsidian-950">No sample profiles match that exact filter combination.</p>
+            <button type="button" onclick="resetBenchFilters()" class="mt-3 px-4 py-2 rounded-lg bg-obsidian-950 text-gold-400 text-xs font-semibold">
+              Reset Filters
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(candidate => `
+        <article class="candidate-card bg-alabaster-50 rounded-2xl border border-zinc-200 shadow-executive p-6 flex flex-col justify-between hover:border-gold-500 transition-all">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-obsidian-950 text-gold-400 border border-gold-400/35 font-mono text-xs font-bold tracking-wide">
+                ${candidate.id}
+              </span>
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">
+                ${candidate.categoryLabel}
+              </span>
+            </div>
+
+            <h3 class="font-serif text-xl font-bold text-obsidian-950 mt-4 leading-snug">
+              ${candidate.title}
+            </h3>
+
+            <div class="mt-2 flex flex-wrap items-center gap-1.5">
+              <span class="inline-flex items-center text-xs font-semibold text-gold-700 bg-gold-50 border border-gold-500/35 px-2.5 py-1 rounded-md">
+                ${candidate.practiceArea}
+              </span>
+              <span class="inline-flex items-center text-[11px] font-medium text-zinc-600 bg-white border border-zinc-200 px-2 py-1 rounded-md">
+                ${candidate.timezones.join(' / ')}
+              </span>
+            </div>
+
+            <p class="mt-4 text-sm text-zinc-600 leading-relaxed">
+              <strong class="text-obsidian-950 font-semibold">Strengths:</strong> ${candidate.strengthsSummary}
+            </p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-zinc-200 flex items-center justify-between gap-2">
+            <button
+              type="button"
+              onclick="openDossierModal('${candidate.id}')"
+              class="text-xs font-bold text-obsidian-950 hover:text-gold-600 inline-flex items-center gap-1 transition-colors py-1.5"
+            >
+              <span>Inspect Dossier</span>
+              <span>&rarr;</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="requestSpecificCandidate('${candidate.id}', '${candidate.practiceArea}', '${candidate.category}')"
+              class="px-3.5 py-2 rounded-lg bg-white hover:bg-obsidian-950 text-obsidian-950 hover:text-gold-400 border border-zinc-300 hover:border-obsidian-950 text-xs font-semibold transition-all"
+            >
+              Request Blind PDF
+            </button>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    document.querySelectorAll('.filter-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.getAttribute('data-filter');
+        document.querySelectorAll('.filter-tab').forEach(b => {
+          b.classList.remove('bg-obsidian-950', 'text-gold-400', 'border-gold-400/40', 'shadow-sm');
+          b.classList.add('bg-alabaster-100', 'text-zinc-700', 'border-transparent');
+        });
+        btn.classList.remove('bg-alabaster-100', 'text-zinc-700', 'border-transparent');
+        btn.classList.add('bg-obsidian-950', 'text-gold-400', 'border-gold-400/40', 'shadow-sm');
+        renderCandidates();
+      });
+    });
+
+    document.querySelectorAll('.tz-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeTimezone = btn.getAttribute('data-tz');
+        document.querySelectorAll('.tz-btn').forEach(b => {
+          b.classList.remove('bg-gold-100', 'text-obsidian-950', 'border-gold-500/50');
+          b.classList.add('bg-alabaster-100', 'text-zinc-600', 'border-transparent');
+        });
+        btn.classList.remove('bg-alabaster-100', 'text-zinc-600', 'border-transparent');
+        btn.classList.add('bg-gold-100', 'text-obsidian-950', 'border-gold-500/50');
+        renderCandidates();
+      });
+    });
+
+    function resetBenchFilters() {
+      const allRoleTab = document.querySelector('.filter-tab[data-filter="ALL"]');
+      const allTzBtn = document.querySelector('.tz-btn[data-tz="ALL"]');
+      if (allRoleTab) allRoleTab.click();
+      if (allTzBtn) allTzBtn.click();
+    }
+
+    function filterAndScrollToBench(categoryCode) {
+      const targetTab = document.querySelector(`.filter-tab[data-filter="${categoryCode}"]`);
+      if (targetTab) targetTab.click();
+      document.getElementById('talent-bench').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Dossier Preview Modal Logic
+    function openDossierModal(candidateId) {
+      const candidate = CANDIDATES.find(c => c.id === candidateId);
+      if (!candidate) return;
+      selectedModalCandidate = candidate;
+
+      document.getElementById('modal-candidate-id').textContent = candidate.id;
+      document.getElementById('modal-candidate-category').textContent = candidate.categoryLabel;
+      document.getElementById('modal-candidate-title').textContent = candidate.title;
+      document.getElementById('modal-candidate-tz').textContent = candidate.timezone;
+      document.getElementById('modal-candidate-summary').textContent = candidate.executiveSummary;
+
+      document.getElementById('modal-candidate-bullets').innerHTML = candidate.bullets.map(b => `
+        <li class="flex items-start gap-2.5">
+          <span class="w-1.5 h-1.5 rounded-full bg-gold-500 mt-2 shrink-0"></span>
+          <span>${b}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modal-candidate-tools').innerHTML = candidate.tools.map(t => `
+        <span class="px-3 py-1 rounded-md bg-alabaster-100 border border-zinc-300 text-obsidian-950 text-xs font-semibold">${t}</span>
+      `).join('');
+
+      document.getElementById('dossier-modal').classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeDossierModal() {
+      document.getElementById('dossier-modal').classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('close-dossier-modal').addEventListener('click', closeDossierModal);
+    document.getElementById('modal-close-secondary').addEventListener('click', closeDossierModal);
+    document.getElementById('dossier-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'dossier-modal') closeDossierModal();
+    });
+
+    document.getElementById('modal-request-pdf-btn').addEventListener('click', () => {
+      if (!selectedModalCandidate) return;
+      const c = selectedModalCandidate;
+      closeDossierModal();
+      requestSpecificCandidate(c.id, c.practiceArea, c.category);
+    });
+
+    // Pre-Fill Form & Inquiry Brief Builder
+    function requestSpecificCandidate(candidateId, practiceArea, categoryCode) {
+      const roleSelect = document.getElementById('req-role');
+      const practiceSelect = document.getElementById('req-practice');
+      const idInput = document.getElementById('req-candidate-id');
+
+      if (categoryCode === 'LP-PAR') roleSelect.value = 'Remote Paralegal (LP-PAR)';
+      if (categoryCode === 'LP-CM') roleSelect.value = 'Remote Case Manager (LP-CM)';
+      if (categoryCode === 'LP-INT') roleSelect.value = 'Legal Intake Specialist (LP-INT)';
+
+      for (let i = 0; i < practiceSelect.options.length; i++) {
+        if (practiceSelect.options[i].value.toLowerCase().includes(practiceArea.split('&')[0].trim().toLowerCase())) {
+          practiceSelect.selectedIndex = i;
+          break;
+        }
+      }
+
+      idInput.value = candidateId;
+      document.getElementById('request-profiles').scrollIntoView({ behavior: 'smooth' });
+      buildInquirySummary(true);
+    }
+
+    function selectEngagementAndScroll(modelName) {
+      document.getElementById('req-engagement').value = modelName;
+      document.getElementById('request-profiles').scrollIntoView({ behavior: 'smooth' });
+      showToast(`Selected "${modelName}" in request form`);
+    }
+
+    function buildInquirySummary(autoShow = true) {
+      const role = document.getElementById('req-role').value;
+      const practice = document.getElementById('req-practice').value;
+      const timezone = document.getElementById('req-timezone').value;
+      const engagement = document.getElementById('req-engagement').value;
+      const firm = document.getElementById('req-firm').value.trim() || '[Your Name / Law Firm]';
+      const candidateId = document.getElementById('req-candidate-id').value.trim();
+
+      const candidateLine = candidateId
+        ? `• Featured Candidate Requested: ${candidateId}\n`
+        : '';
+
+      const message =
+`Hi Lex Placements Team,
+
+I reviewed your agency portfolio and would like to request anonymized 1-page candidate dossiers for our firm:
+
+• Contact / Law Firm: ${firm}
+• Role Needed: ${role}
+• Practice Area: ${practice}
+• Time-Zone Overlap: ${timezone}
+• Engagement Preference: ${engagement}
+${candidateLine}
+Please send over 2–3 matching blind profiles when convenient.
+
+Best regards,
+${firm}`;
+
+      document.getElementById('generated-inquiry-text').textContent = message;
+
+      const subject = encodeURIComponent(`Blind Profile Request: ${role} (${timezone}) – Lex Placements`);
+      const body = encodeURIComponent(message);
+      document.getElementById('mailto-launch-link').href = `mailto:${AGENCY_EMAIL}?subject=${subject}&body=${body}`;
+
+      if (autoShow) {
+        document.getElementById('request-confirmation').classList.remove('hidden');
+      }
+      return message;
+    }
+
+    document.getElementById('profile-request-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      buildInquirySummary(true);
+      showToast('Dossier request prepared for lexplacements88@gmail.com!');
+    });
+
+    document.getElementById('copy-request-btn').addEventListener('click', () => {
+      buildInquirySummary(true);
+      copyGeneratedText();
+    });
+
+    function copyGeneratedText() {
+      const text = document.getElementById('generated-inquiry-text').textContent;
+      copyTextValue(text, 'Request summary copied to clipboard!');
+    }
+
+    function copyTextValue(text, successMsg = 'Copied to clipboard!') {
+      const tempTextArea = document.createElement('textarea');
+      tempTextArea.value = text;
+      document.body.appendChild(tempTextArea);
+      tempTextArea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Please select and copy the text manually.');
+      }
+      document.body.removeChild(tempTextArea);
+    }
+
+    // Lower-Right Contact Us Modal Controls
+    const contactWidgetModal = document.getElementById('contact-widget-modal');
+    function openContactWidgetModal() {
+      contactWidgetModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeContactWidgetModal() {
+      contactWidgetModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+    document.getElementById('close-contact-widget-btn').addEventListener('click', closeContactWidgetModal);
+    contactWidgetModal.addEventListener('click', (e) => {
+      if (e.target.id === 'contact-widget-modal') closeContactWidgetModal();
+    });
+
+    function getQuickMessageText() {
+      const name = document.getElementById('qm-name').value.trim() || '[Your Name / Law Firm]';
+      const email = document.getElementById('qm-email').value.trim() || '[Your Email]';
+      const body = document.getElementById('qm-body').value.trim() || '[Your message]';
+      return `Hi Lex Placements,\n\nFrom: ${name} (${email})\n\n${body}`;
+    }
+
+    function copyQuickMessage() {
+      copyTextValue(getQuickMessageText(), 'Message copied to clipboard!');
+    }
+
+    document.getElementById('quick-message-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('qm-name').value.trim();
+      const text = getQuickMessageText();
+      const subject = encodeURIComponent(`Inquiry from ${name} — Lex Placements`);
+      const body = encodeURIComponent(text);
+      window.location.href = `mailto:${AGENCY_EMAIL}?subject=${subject}&body=${body}`;
+      showToast('Opening email draft to lexplacements88@gmail.com');
+    });
+
+    // Founder Contact Links Customization (Defaulted to Founder's & Agency Calendly Details)
+    const DEFAULT_LINKS = {
+      email: 'jxmblegal@gmail.com',
+      linkedin: 'https://www.linkedin.com/in/john-xyle-mark-bauso-8b259344b/',
+      calendly: 'https://calendly.com/lexplacements88/30min'
+    };
+
+    function getSavedContactLinks() {
+      try {
+        const saved = localStorage.getItem('lex_placements_contact_links_v3');
+        return saved ? { ...DEFAULT_LINKS, ...JSON.parse(saved) } : DEFAULT_LINKS;
+      } catch (e) {
+        return DEFAULT_LINKS;
+      }
+    }
+
+    function applyContactLinks() {
+      const links = getSavedContactLinks();
+      const emailLink = document.getElementById('display-email-link');
+      const emailText = document.getElementById('display-email-text');
+      const liLink = document.getElementById('display-linkedin-link');
+      const liText = document.getElementById('display-linkedin-text');
+      const calLink = document.getElementById('display-calendly-link');
+      const calText = document.getElementById('display-calendly-text');
+
+      emailLink.href = `mailto:${links.email}`;
+      emailText.textContent = links.email;
+
+      liLink.href = links.linkedin;
+      liText.textContent = links.linkedin.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+
+      calLink.href = links.calendly;
+      calText.textContent = (links.calendly === 'https://calendly.com' || links.calendly === 'https://calendly.com/lexplacements88/30min')
+        ? 'Schedule Discovery Call on Calendly'
+        : links.calendly.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+
+      const widgetEmail = document.getElementById('widget-founder-email-link');
+      const widgetLi = document.getElementById('widget-linkedin-link');
+      const widgetCal = document.getElementById('widget-calendly-link');
+      if (widgetEmail) widgetEmail.href = `mailto:${links.email}`;
+      if (widgetLi) widgetLi.href = links.linkedin;
+      if (widgetCal) widgetCal.href = links.calendly;
+    }
+
+    const editContactModal = document.getElementById('edit-contact-modal');
+    document.getElementById('open-edit-contact-btn').addEventListener('click', () => {
+      const links = getSavedContactLinks();
+      document.getElementById('input-business-email').value = links.email;
+      document.getElementById('input-linkedin-url').value = links.linkedin;
+      document.getElementById('input-calendly-url').value = links.calendly;
+      editContactModal.classList.remove('hidden');
+    });
+
+    function closeEditContactModal() {
+      editContactModal.classList.add('hidden');
+    }
+
+    document.getElementById('close-edit-contact-btn').addEventListener('click', closeEditContactModal);
+    document.getElementById('cancel-edit-contact-btn').addEventListener('click', closeEditContactModal);
+    editContactModal.addEventListener('click', (e) => {
+      if (e.target.id === 'edit-contact-modal') closeEditContactModal();
+    });
+
+    document.getElementById('edit-contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const updated = {
+        email: document.getElementById('input-business-email').value.trim(),
+        linkedin: document.getElementById('input-linkedin-url').value.trim(),
+        calendly: document.getElementById('input-calendly-url').value.trim()
+      };
+      try {
+        localStorage.setItem('lex_placements_contact_links_v3', JSON.stringify(updated));
+      } catch (err) {}
+      applyContactLinks();
+      closeEditContactModal();
+      showToast('Founder contact links updated!');
+    });
+
+    // Mobile Menu & Toast Utility
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    let toastTimeout;
+    function showToast(msg) {
+      const banner = document.getElementById('toast-banner');
+      document.getElementById('toast-message').textContent = msg;
+      banner.classList.remove('hidden');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add('hidden');
+      }, 3200);
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderCandidates();
+      applyContactLinks();
+    });
+  </script>
+</body>
+</html>
